@@ -1,6 +1,6 @@
 cabeza
 piernas
-brazos
 
-Pito
+brazo
+otro brazo
 bigote
