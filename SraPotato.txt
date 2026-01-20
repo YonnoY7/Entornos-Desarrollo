@@ -1,0 +1,5 @@
+cabeza
+piernas
+nariz
+
+Borrado cosas machistas.
