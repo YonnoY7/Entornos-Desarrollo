@@ -6,9 +6,21 @@ otro brazo
 bigote
 
 
+
 Cosas de hombre
 si como que coass de hombre
 si claro 
 if(cosasDeHombre){
 	SYstem.out.println("Cosas de hombre");	
+};
+
+Otra vez cosas de mujer 
+más cosas de mujer 
+for(int i = 0; i < CosasMujer; i++){
+	syso("Cosas mujer, sí.");
+};
+muchas más coass de mujer 
+también cosas de mujer 
+if(cosasDeMujer){
+	System.out.println("Cosas de mujer.");
 };
