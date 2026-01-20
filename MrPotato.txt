@@ -9,4 +9,6 @@ bigote
 Cosas de hombre
 si como que coass de hombre
 si claro 
-
+if(cosasDeHombre){
+	SYstem.out.println("Cosas de hombre");	
+};
