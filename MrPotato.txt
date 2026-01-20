@@ -8,6 +8,9 @@ bigote
 
 Otra vez cosas de mujer 
 más cosas de mujer 
+for(int i = 0; i < CosasMujer; i++){
+	syso("Cosas mujer, sí.");
+};
 muchas más coass de mujer 
 también cosas de mujer 
 if(cosasDeMujer){
