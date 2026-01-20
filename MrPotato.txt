@@ -6,8 +6,10 @@ otro brazo
 bigote
 
 
-SraPotato cosas de ella 
-coass de mujeres 
-más cosas de mujeres 
-muchas más cosas de mujeres 
-
+Otra vez cosas de mujer 
+más cosas de mujer 
+muchas más coass de mujer 
+también cosas de mujer 
+if(cosasDeMujer){
+	System.out.println("Cosas de mujer.");
+};
